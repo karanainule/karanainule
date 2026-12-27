@@ -42,7 +42,7 @@ class Karan:
     name        = "Karan Ainule"
     college     = "JSPM's Jayawantrao Sawant College of Engineering"
     degree      = "B.E. Information Technology"
-    cgpa        = 9.25
+    cgpa        = 8.12
     location    = "Pune, India"
     role        = "Placement Coordinator (300+ IT students)"
     passion     = ["Full-Stack Dev", "AI Systems", "Open Source"]
