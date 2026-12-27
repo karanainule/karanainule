@@ -154,6 +154,48 @@ class Karan:
 </p>
 
 ---
+## 🏅 GSSoC 2026 Badges
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="140">
+        <img src="https://github.com/user-attachments/assets/3c301250-7d8d-409e-9c56-0ef2e3d1e27f" width="110" alt="Rising Star" /><br />
+        <sub><b>Rising Star</b></sub>
+      </td>
+      <td align="center" width="140">
+        <img src="https://github.com/user-attachments/assets/bc4cf53d-863a-434d-8446-dcfa5c9f7c91" width="110" alt="Contributor" /><br />
+        <sub><b>Contributor</b></sub>
+      </td>
+      <td align="center" width="140">
+        <img src="https://github.com/user-attachments/assets/1373d4e7-9675-4c34-9ffe-3c0385220da9" width="110" alt="Bounty Hunter" /><br />
+        <sub><b>Bounty Hunter</b></sub>
+      </td>
+      <td align="center" width="140">
+        <img src="https://github.com/user-attachments/assets/a7ca082a-abff-4a60-9e6d-3fc0cab690b8" width="110" alt="Point Scorer" /><br />
+        <sub><b>Point Scorer</b></sub>
+      </td>
+    </tr>
+  </table>
+  <table>
+    <tr>
+      <td align="center" width="140">
+        <img src="https://github.com/user-attachments/assets/c9184905-b5f0-4011-a532-1f1247ff8283" width="110" alt="First Steps" /><br />
+        <sub><b>First Steps</b></sub>
+      </td>
+      <td align="center" width="140">
+        <img src="https://github.com/user-attachments/assets/50db9034-b7ae-484a-80fe-72830a99e086" width="110" alt="Profile Complete" /><br />
+        <sub><b>Profile Complete</b></sub>
+      </td>
+      <td align="center" width="140">
+        <img src="https://github.com/user-attachments/assets/a0398bb2-8922-4f25-b8b3-5246a6b658b1" width="110" alt="Discord Verified" /><br />
+        <sub><b>Discord Verified</b></sub>
+      </td>
+    </tr>
+  </table>
+</div>
+
+---
 
 ## 🌐 Let's Connect!
 
